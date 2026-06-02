@@ -1,6 +1,10 @@
 # RAG Project
 
-This project is a lightweight Retrieval-Augmented Generation (RAG) app built in Python. It ingests content from a PDF, a DOCX file, and a web page, stores embeddings in a local Chroma vector database, and answers questions with Google Gemini using retrieved context only.
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
+[![Status](https://img.shields.io/badge/Status-Ready%20to%20run-brightgreen.svg)]()
+
+This is a compact Retrieval-Augmented Generation (RAG) system built in Python. It ingests a PDF, a DOCX file, and a web page, stores the content in a local Chroma vector database, and answers questions with Google Gemini using retrieved context only.
 
 ## What It Does
 

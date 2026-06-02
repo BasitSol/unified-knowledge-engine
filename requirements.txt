@@ -1,0 +1,12 @@
+beautifulsoup4
+chromadb
+docx2txt
+langchain-chroma
+langchain-community
+langchain-core
+langchain-google-genai
+langchain-huggingface
+langchain-text-splitters
+python-dotenv
+pypdf
+sentence-transformers
